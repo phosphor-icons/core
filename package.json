@@ -51,6 +51,7 @@
   "packageManager": "pnpm@9",
   "scripts": {
     "collate": "tsx ./scripts/collate.ts",
+    "orient": "tsx ./scripts/orient.ts",
     "catalog": "tsx ./scripts/catalog.ts && pnpm format",
     "format": "prettier --write ./src/** ./scripts/**",
     "build": "vite build && tsc --emitDeclarationOnly"
